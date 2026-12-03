@@ -1,33 +1,58 @@
-# 👋 Hi, I am Hemmy
+# Hey, I'm Hemmy 👋
 
-## About Me
-I am a Full-Stack developer who loves to work with Javascript and PHP applications. You can find me building Tensorflow.JS and Flutter projects sometimes.
+Software developer, independent builder, and a curious human based in Peterborough, Canada 🇨🇦
 
-### 🔭 I’m currently working on
-- Soft wake - Have your LED RGB strip wake you up like a sunrise. An IoT and Web based project to replace sound with light for alarms. [mini_project]
-- [Calendr.cc](https://calendr.cc)
+I enjoy building things that bridge the gap between software and the physical world.
 
-### 🌱 I’m currently learning
-- The Craft of Research - Wayne Booth, Gregory Colomb, Joseph Willams
-- Benjamin Franklin: An American Life: Isaacson, Walter
+## About me
 
-### 📫 How to reach me
-- [Twitter](https://twitter.com/hemnathmouli) 🐤
-- [Instagram](https://instagram.com/hemmycodes) 📷
-- [LinkedIn](https://linkedin.com/in/hemnathmouli) 💼👨‍💻
-- Website *coming soon*
+- ✈️ Full-Stack Software Developer at Eagle Aerospace, building technology for airport operations.
+- 🌎 Working with geospatial systems, real-time data, aviation technology, and cloud infrastructure.
+- ⚡ Founder of [Electric City Labs](https://electriccitylabs.ca), an independent technology venture.
+- 🛠️ Interested in embedded systems, IoT, automation, and practical applications of AI.
+- 🛩️ Former student pilot with an appreciation for aviation beyond software.
 
-<!--
-**hemnathmouli/hemnathmouli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work with
 
-Here are some ideas to get you started:
+**Languages**  
+JavaScript · TypeScript · SQL · Python
 
--  ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Application Development**  
+React · Node.js · Express · Redux · Socket.IO
+
+**Geospatial & Aviation**  
+ArcGIS Maps SDK · PostGIS · Leaflet · ADS-B · FAA SWIM
+
+**Infrastructure & DevOps**  
+Azure · Kubernetes · Docker · RabbitMQ · Nginx · CI/CD
+
+**Databases & Storage**  
+PostgreSQL · MinIO
+
+## Currently exploring
+
+- Local AI models and self-hosted infrastructure.
+- Embedded systems and hardware-software integration.
+- Building useful, sustainable independent software products.
+- Engineering reliable systems for real-world operations.
+
+## Beyond the keyboard
+
+When I'm not writing software, you'll probably find me:
+
+- 🪵 Making something out of wood.
+- 📷 Exploring the world through photography.
+- 🏕️ Camping, hiking, or taking an unnecessarily long road trip.
+- 🎸 Playing guitar.
+- 🐕 Exploring the outdoors with Tayto.
+
+## Find me elsewhere
+
+- [Website — Electric City Labs](https://electriccitylabs.ca)
+- [LinkedIn](https://linkedin.com/in/hemnathmouli)
+- [Instagram](https://instagram.com/hemmycodes)
+- [X / Twitter](https://twitter.com/hemnathmouli)
+
+---
+
+*Stay curious. Build meaningful things. Never stop being a beginner.*
